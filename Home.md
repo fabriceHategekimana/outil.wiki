@@ -15,7 +15,7 @@
 
 ----
 
-# langage natif (2)
+# langage natif (3)
 
 ## gestion de liste
 liste: [], [1,2,3], ...   
